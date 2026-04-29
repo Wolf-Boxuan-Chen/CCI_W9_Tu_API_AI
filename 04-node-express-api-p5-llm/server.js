@@ -43,10 +43,10 @@ app.post("/api/ask", async (req, res) => {
           },
           { role: "user", content: req.body.message }
         ],
-        temperature: 1,
+        temperature: 1.5,
         top_p: 0.95,
-        max_tokens: 1000,
-        chat_template_kwargs: { thinking: true }
+        max_tokens: 20,
+        chat_template_kwargs: { thinking: false }
       })
     }
   );
